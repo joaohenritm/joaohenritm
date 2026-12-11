@@ -6,7 +6,7 @@
 </div>
 	
 ## ***João Henrique Tavares***
-I'm 23 years old and the first time that I heard about Data Science was during my bachelor, more specifically in the econometrics subject, since then my interest in this area only has grown and now I am developing data products to resolve business problems.
+I'm 27 years old and work at Banco do Brasil. I first heard about Data Science during my bachelor's degree, in the econometrics subject. I build these projects purely out of curiosity.
 
 <h3>Analytical Tools:</h3>
 	
