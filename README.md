@@ -22,14 +22,12 @@ I'm 23 years old and the first time that I heard about Data Science was during m
 	
 ### Projects
 
-| Start Date | Project Name | Link | Status |
-| ---------- | ------------ | ---- | -------- |
-| 2022-03-27 | House Rocket Analysis | https://github.com/joaohenritm/Project-House-Rocket | Finished |
-| 2022-04-05 | Star Jeans Analysis | https://github.com/joaohenritm/Star-Jeans | Populating the Database |
-| 2022-04-19 | Rossmann Sales Forecast | https://github.com/joaohenritm/Rossman | Finished |
-| 2022-04-27 | Health Insurance Cross Sell | https://github.com/joaohenritm/Health-Insurance-Cross-Sell | Finished | 
-| 2022-05-05 | Imóveis em Olinda | https://github.com/joaohenritm/Imoveis-Olinda | In development |
-| 2022-05-15 | Loyalty Program - Insiders | https://github.com/joaohenritm/Insiders-Clustering | In development | 
+| Start Date | Project Name | Description |
+| ---------- | ------------ | ----------- |
+| 2022-05-02 | [BMI Calculator](https://github.com/joaohenritm/BMI_Calculator) | Python program that calculates the Body Mass Index and its health risk level |
+| 2022-06-29 | [Lotofácil](https://github.com/joaohenritm/lotofacil) | Initial preparation of historical Lotofácil lottery results (Brazil) |
+| 2022-08-17 | [Capital Markets](https://github.com/joaohenritm/mercado_capitais) | Price analysis and correlation of Brazilian food company stocks |
+| 2026-12-10 | [Real Estate in João Pessoa](https://github.com/joaohenritm/imoveis_jampa) | Web scraping of property listings, neighborhood reports and a 10-year comparison with the Tesouro Selic bond |
 
 <!---
 jaohenritm/jaohenritm is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
